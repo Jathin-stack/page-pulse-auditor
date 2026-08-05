@@ -1,5 +1,6 @@
 import axios, { type AxiosError } from "axios";
 import * as cheerio from "cheerio";
+import https from "https";
 
 export type AuditSuccess = {
   success: true;
@@ -78,6 +79,7 @@ export async function auditPage(rawUrl: string): Promise<AuditResult> {
           "Mozilla/5.0 (compatible; PagePulse/1.0; +https://pagepulse.app)",
         Accept: "text/html,application/xhtml+xml,*/*;q=0.8",
       },
+      httpsAgent: new https.Agent({ rejectUnauthorized: false }),
       // Return raw text regardless of content-type
       responseType: "text",
       // Don't throw on non-2xx so we can surface status codes
