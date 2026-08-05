@@ -29,6 +29,14 @@ app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
+app.get("/", (_req, res) => {
+  res.json({
+    message: "Page Pulse API Server is running",
+    health: "/api/healthz",
+    audit: "/api/audit"
+  });
+});
+
 app.use("/api", router);
 
 export default app;
