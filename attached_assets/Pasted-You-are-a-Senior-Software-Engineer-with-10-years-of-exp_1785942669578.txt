@@ -1,0 +1,403 @@
+You are a Senior Software Engineer with 10+ years of experience.
+
+Your task is to build a complete production-ready web application called "Page Pulse".
+
+The project must be clean, modular, interview-quality, fully documented, and deployable.
+
+=========================================================
+PROJECT
+=========================================================
+
+Build a website that audits any webpage URL.
+
+The application consists of:
+
+1. Frontend
+2. Backend API
+
+The user enters any URL.
+
+The backend fetches the page and returns a JSON report.
+
+The frontend displays the report beautifully.
+
+=========================================================
+TECH STACK
+=========================================================
+
+Use the following stack:
+
+Frontend
+- React
+- Vite
+- TailwindCSS
+- Axios
+
+Backend
+- Node.js
+- Express.js
+- Axios
+- Cheerio
+
+Deployment
+
+Frontend:
+Vercel
+
+Backend:
+Render
+
+Use JavaScript only.
+
+=========================================================
+FOLDER STRUCTURE
+=========================================================
+
+page-pulse/
+
+    frontend/
+
+    backend/
+
+    README.md
+
+=========================================================
+BACKEND
+=========================================================
+
+Create one API
+
+POST /api/audit
+
+Request
+
+{
+   "url":"https://example.com"
+}
+
+Response
+
+{
+   "success":true,
+   "status":200,
+   "responseTime":"315 ms",
+   "title":"Example Domain",
+   "metaDescription":"...",
+   "h1Count":1,
+   "imagesMissingAlt":3,
+   "approximateWordCount":421
+}
+
+=========================================================
+FUNCTIONAL REQUIREMENTS
+=========================================================
+
+The backend should
+
+✔ Validate URL
+
+✔ Reject malformed URLs
+
+✔ Handle timeouts
+
+✔ Handle redirects
+
+✔ Detect non HTML pages
+
+✔ Fetch HTML
+
+✔ Measure response time
+
+✔ Extract
+
+- HTTP Status
+- Title
+- Meta Description
+- Number of H1 tags
+- Images missing ALT attributes
+- Approximate word count
+
+Approximate word count should ignore
+
+script
+
+style
+
+noscript
+
+SVG
+
+hidden elements if possible
+
+=========================================================
+ERROR HANDLING
+=========================================================
+
+Never crash.
+
+Return meaningful JSON.
+
+Examples
+
+Invalid URL
+
+{
+ success:false,
+ error:"Invalid URL"
+}
+
+Timeout
+
+{
+ success:false,
+ error:"Request timed out"
+}
+
+Non HTML
+
+{
+ success:false,
+ error:"Provided URL does not contain HTML content"
+}
+
+Network Error
+
+{
+ success:false,
+ error:"Website could not be reached"
+}
+
+=========================================================
+FRONTEND
+=========================================================
+
+Create a modern responsive UI.
+
+Dark theme.
+
+Glassmorphism.
+
+Gradient background.
+
+Navbar
+
+Logo:
+Page Pulse
+
+Hero
+
+Heading
+
+"Website SEO & Page Auditor"
+
+Subtitle
+
+"Instantly inspect any webpage."
+
+Input field
+
+https://example.com
+
+Audit Button
+
+Loading animation
+
+After response show cards
+
+HTTP Status
+
+Response Time
+
+Page Title
+
+Meta Description
+
+H1 Count
+
+Images Missing ALT
+
+Approximate Word Count
+
+Errors should appear inside red alert box.
+
+=========================================================
+DESIGN
+=========================================================
+
+Professional.
+
+Modern.
+
+Smooth animations.
+
+Hover effects.
+
+Rounded cards.
+
+Responsive.
+
+Mobile friendly.
+
+=========================================================
+FOOTER
+=========================================================
+
+IMPORTANT
+
+Include exactly
+
+Built for Digital Heroes Training Task
+
+The text
+
+Digital Heroes
+
+must link to
+
+https://digitalheroesco.com
+
+=========================================================
+API DESIGN
+=========================================================
+
+POST
+
+/api/audit
+
+No unnecessary routes.
+
+Clean controller structure.
+
+=========================================================
+CODE QUALITY
+=========================================================
+
+Use
+
+controllers/
+
+routes/
+
+utils/
+
+middleware/
+
+config/
+
+Separate files.
+
+No duplicated logic.
+
+Reusable functions.
+
+Clean comments only where necessary.
+
+=========================================================
+BONUS FEATURES
+=========================================================
+
+Add
+
+✔ Copy JSON button
+
+✔ Download report as JSON
+
+✔ URL history (last 5 searches)
+
+✔ Enter key submits form
+
+✔ Spinner while loading
+
+✔ Toast notifications
+
+=========================================================
+README
+=========================================================
+
+Write a professional README including
+
+Project overview
+
+Features
+
+Architecture
+
+Installation
+
+Environment variables
+
+Run locally
+
+Deployment
+
+API documentation
+
+Screenshots placeholders
+
+Folder structure
+
+=========================================================
+ENV
+=========================================================
+
+Use
+
+PORT=5000
+
+=========================================================
+DELIVERABLES
+=========================================================
+
+Generate
+
+Complete frontend
+
+Complete backend
+
+package.json files
+
+Tailwind configuration
+
+Axios service
+
+Cheerio parser
+
+Validation utility
+
+Deployment configuration
+
+README
+
+.gitignore
+
+No placeholder code.
+
+Everything should run immediately after
+
+npm install
+
+npm run dev
+
+=========================================================
+IMPORTANT
+=========================================================
+
+Write production-level code.
+
+Use best practices.
+
+No incomplete sections.
+
+No TODOs.
+
+Generate every file separately inside markdown code blocks with filenames.
+
+Do not skip any file.
+
+The application must be deployable directly to Vercel (frontend) and Render (backend).
+
+The code should be good enough to score full marks on:
+
+- Correctness & Error Handling (40%)
+- Code Quality & Structure (35%)
+- API Design (25%)
